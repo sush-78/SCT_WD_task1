@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio | Sushrutha Methuku</title>
+  <meta name="description" content="Explore the UI engineering, web architecture, and design system projects by Sushrutha Methuku.">
+  <link rel="stylesheet" href="style.css">
+  <script src="navbar.js" defer></script>
+  <style>
+    /* Custom transition for filtered cards */
+    .portfolio-card {
+      transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+      display: block;
+      color: inherit;
+    }
+    .portfolio-card.hide {
+      opacity: 0;
+      transform: scale(0.9);
+      pointer-events: none;
+      position: absolute;
+      width: 0;
+      height: 0;
+      overflow: hidden;
+      margin: 0;
+      border: none;
+      padding: 0;
+    }
+  </style>
+</head>
+<body>
+
+  <main>
+    <!-- Banner Section -->
+    <section class="section" style="padding-top: 10rem; padding-bottom: 2rem;">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Selected Projects</span>
+          <h1 class="section-title">Case Studies.</h1>
+          <p class="section-desc">A showcase of bespoke web interfaces, visual directions, and clean software designs.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Filters and Grid -->
+    <section class="section" style="padding-top: 0;">
+      <div class="container">
+        
+        <!-- Interactive Filters -->
+        <div class="filter-tabs">
+          <button class="filter-tab active" data-filter="all">All Projects</button>
+          <button class="filter-tab" data-filter="design">UI/UX Design</button>
+          <button class="filter-tab" data-filter="development">Development</button>
+          <button class="filter-tab" data-filter="branding">Branding</button>
+        </div>
+
+        <!-- Portfolio Cards Grid -->
+        <div class="portfolio-grid" id="portfolioGrid">
+          
+          <!-- Card 1 (REAL LINK to Task 2 Stopwatch!) -->
+          <a href="../task2/index.html" class="portfolio-card" data-category="development" target="_blank">
+            <div class="port-img-container">
+              <div class="port-img" style="background: linear-gradient(135deg, var(--bg-3), var(--amber)); width:100%; height:100%;"></div>
+              <div class="port-overlay">
+                <span style="color:#fff; font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.05em; text-transform: uppercase; font-weight:600;">Launch App</span>
+                <div class="overlay-btn">→</div>
+              </div>
+            </div>
+            <div class="port-content">
+              <span class="port-tag">Development</span>
+              <h3 class="port-title">Quantum Chrono</h3>
+              <p class="port-desc">A premium stopwatch application featuring high-precision frame rates, lap delta stats, and audio cues.</p>
+            </div>
+          </a>
+
+          <!-- Card 2 -->
+          <a href="#" class="portfolio-card" data-category="design">
+            <div class="port-img-container">
+              <div class="port-img" style="background: linear-gradient(135deg, var(--bg-3), #5c5750); width:100%; height:100%;"></div>
+              <div class="port-overlay">
+                <span style="color:#fff; font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.05em; text-transform: uppercase; font-weight:600;">View Concept</span>
+                <div class="overlay-btn">→</div>
+              </div>
+            </div>
+            <div class="port-content">
+              <span class="port-tag">UI/UX Design</span>
+              <h3 class="port-title">Nebula Dashboard</h3>
+              <p class="port-desc">An advanced visualization console with real-time reactive charting systems and dark glass components.</p>
+            </div>
+          </a>
+
+          <!-- Card 3 -->
+          <a href="#" class="portfolio-card" data-category="branding">
+            <div class="port-img-container">
+              <div class="port-img" style="background: linear-gradient(135deg, var(--bg-3), var(--amber-dim)); width:100%; height:100%;"></div>
+              <div class="port-overlay">
+                <span style="color:#fff; font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.05em; text-transform: uppercase; font-weight:600;">View System</span>
+                <div class="overlay-btn">→</div>
+              </div>
+            </div>
+            <div class="port-content">
+              <span class="port-tag">Branding</span>
+              <h3 class="port-title">Aether UI System</h3>
+              <p class="port-desc">A scalable, production-ready system of modular visual components, color spacing tables, and typography sets.</p>
+            </div>
+          </a>
+
+          <!-- Card 4 -->
+          <a href="#" class="portfolio-card" data-category="development">
+            <div class="port-img-container">
+              <div class="port-img" style="background: linear-gradient(135deg, var(--bg-3), #3e3c44); width:100%; height:100%;"></div>
+              <div class="port-overlay">
+                <span style="color:#fff; font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.05em; text-transform: uppercase; font-weight:600;">View Source</span>
+                <div class="overlay-btn">→</div>
+              </div>
+            </div>
+            <div class="port-content">
+              <span class="port-tag">Development</span>
+              <h3 class="port-title">Glacial Web Engine</h3>
+              <p class="port-desc">Lightweight front-end rendering engine designed for fast transitions and zero latency.</p>
+            </div>
+          </a>
+
+          <!-- Card 5 -->
+          <a href="#" class="portfolio-card" data-category="branding">
+            <div class="port-img-container">
+              <div class="port-img" style="background: linear-gradient(135deg, var(--bg-3), var(--amber-glow)); width:100%; height:100%;"></div>
+              <div class="port-overlay">
+                <span style="color:#fff; font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.05em; text-transform: uppercase; font-weight:600;">View Book</span>
+                <div class="overlay-btn">→</div>
+              </div>
+            </div>
+            <div class="port-content">
+              <span class="port-tag">Branding</span>
+              <h3 class="port-title">Vortex Identity</h3>
+              <p class="port-desc">A complete asset pack, vector configurations, logo marks, and visual palettes for a futuristic tech agency.</p>
+            </div>
+          </a>
+
+          <!-- Card 6 -->
+          <a href="#" class="portfolio-card" data-category="design">
+            <div class="port-img-container">
+              <div class="port-img" style="background: linear-gradient(135deg, var(--bg-3), #4e4033); width:100%; height:100%;"></div>
+              <div class="port-overlay">
+                <span style="color:#fff; font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.05em; text-transform: uppercase; font-weight:600;">View Details</span>
+                <div class="overlay-btn">→</div>
+              </div>
+            </div>
+            <div class="port-content">
+              <span class="port-tag">UI/UX Design</span>
+              <h3 class="port-title">Solaris Concept</h3>
+              <p class="port-desc">A single-page marketing concept using scroll-bound animations, blurred backdrop spheres, and custom layout shifts.</p>
+            </div>
+          </a>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    // Portfolio Filtering logic
+    document.addEventListener("DOMContentLoaded", () => {
+      const filters = document.querySelectorAll(".filter-tab");
+      const cards = document.querySelectorAll(".portfolio-card");
+
+      filters.forEach(filter => {
+        filter.addEventListener("click", () => {
+          // Switch active class
+          filters.forEach(btn => btn.classList.remove("active"));
+          filter.classList.add("active");
+
+          const selectedCategory = filter.getAttribute("data-filter");
+
+          cards.forEach(card => {
+            const cardCategory = card.getAttribute("data-category");
+            if (selectedCategory === "all" || selectedCategory === cardCategory) {
+              card.classList.remove("hide");
+            } else {
+              card.classList.add("hide");
+            }
+          });
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>
